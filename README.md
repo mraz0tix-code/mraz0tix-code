@@ -30,7 +30,7 @@
 <pre style="color: #ffffff; background: transparent; border: none; padding: 0; margin: 0; font-family: monospace; line-height: 1.2;">
           mraz0tix • Fastfetch
 ───────────────────────────────────────
-  SYSTEM   ➜  Arch Linux x86_64
+  SYSTEM   ➜  NixOS x86_64
   KERNEL   ➜  Linux
   CPU      ➜  Intel(R) Core(TM) i7-6700K
   GPU      ➜  GeForce GTX 1060 6GB
